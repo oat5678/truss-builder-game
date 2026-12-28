@@ -1,0 +1,20 @@
+{
+  "name": "truss-builder-game",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Long-Span Cantilever Truss Challenge — Interactive Structural Engineering Game (3-DOF FEA)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^2.1.9",
+    "vite": "^5.4.0",
+    "vitest": "^2.1.9"
+  }
+}

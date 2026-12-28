@@ -1,0 +1,611 @@
+{
+  "schemaVersion": "1.0.0",
+  "role": "Role 1: CAD Geometry Extractor",
+  "sourceDxf": "input/Cantilever-Truss-custom-2D-SingleLine.dxf",
+  "units": {
+    "length": "m",
+    "elevationDatum": "+0.00m FFL (Bottom Chord at +17.00m)"
+  },
+  "spans": {
+    "span1_m": 24,
+    "span2_m": 22,
+    "span3_cantilever_m": 21,
+    "total_m": 67
+  },
+  "panels": {
+    "span1_panels": 8,
+    "span2_panels": 8,
+    "span3_panels": 8,
+    "total_panels": 24,
+    "panel_lengths_m": {
+      "span1": 3,
+      "span2": 2.75,
+      "span3_cantilever": 2.625
+    }
+  },
+  "depths_m": {
+    "R1_left_at_0m": 2.5,
+    "R2_mid_at_24m": 3.2826,
+    "R3_col_at_46m": 4,
+    "Tip_at_67m": 0.5
+  },
+  "tipDetail": "flip_up",
+  "bottomChordElevation_m": 17,
+  "supports": [
+    {
+      "id": "R1",
+      "node": "B0",
+      "station": 0,
+      "y_m": 0,
+      "z_m": 17,
+      "type": "Roller",
+      "dofRestrained": [
+        "UZ"
+      ]
+    },
+    {
+      "id": "R2",
+      "node": "B8",
+      "station": 8,
+      "y_m": 24,
+      "z_m": 17,
+      "type": "Roller",
+      "dofRestrained": [
+        "UZ"
+      ]
+    },
+    {
+      "id": "R3",
+      "node": "B16",
+      "station": 16,
+      "y_m": 46,
+      "z_m": 17,
+      "type": "Pinned",
+      "dofRestrained": [
+        "UY",
+        "UZ"
+      ]
+    }
+  ],
+  "outOfPlaneBracing": {
+    "system": "Sub-Truss Lateral Bracing (Every 2 Panels)",
+    "topBracePanels": 2,
+    "botBracePanels": 2,
+    "bracedStations": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ]
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "B0",
+      "chord": "BOT",
+      "station": 0,
+      "y_m": 0,
+      "z_m": 17,
+      "support": "R1_Roller",
+      "subTrussBraced": true
+    },
+    {
+      "id": 1,
+      "label": "B1",
+      "chord": "BOT",
+      "station": 1,
+      "y_m": 3,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 2,
+      "label": "B2",
+      "chord": "BOT",
+      "station": 2,
+      "y_m": 6,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 3,
+      "label": "B3",
+      "chord": "BOT",
+      "station": 3,
+      "y_m": 9,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 4,
+      "label": "B4",
+      "chord": "BOT",
+      "station": 4,
+      "y_m": 12,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 5,
+      "label": "B5",
+      "chord": "BOT",
+      "station": 5,
+      "y_m": 15,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 6,
+      "label": "B6",
+      "chord": "BOT",
+      "station": 6,
+      "y_m": 18,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 7,
+      "label": "B7",
+      "chord": "BOT",
+      "station": 7,
+      "y_m": 21,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 8,
+      "label": "B8",
+      "chord": "BOT",
+      "station": 8,
+      "y_m": 24,
+      "z_m": 17,
+      "support": "R2_Roller",
+      "subTrussBraced": true
+    },
+    {
+      "id": 9,
+      "label": "B9",
+      "chord": "BOT",
+      "station": 9,
+      "y_m": 26.75,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 10,
+      "label": "B10",
+      "chord": "BOT",
+      "station": 10,
+      "y_m": 29.5,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 11,
+      "label": "B11",
+      "chord": "BOT",
+      "station": 11,
+      "y_m": 32.25,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 12,
+      "label": "B12",
+      "chord": "BOT",
+      "station": 12,
+      "y_m": 35,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 13,
+      "label": "B13",
+      "chord": "BOT",
+      "station": 13,
+      "y_m": 37.75,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 14,
+      "label": "B14",
+      "chord": "BOT",
+      "station": 14,
+      "y_m": 40.5,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 15,
+      "label": "B15",
+      "chord": "BOT",
+      "station": 15,
+      "y_m": 43.25,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 16,
+      "label": "B16",
+      "chord": "BOT",
+      "station": 16,
+      "y_m": 46,
+      "z_m": 17,
+      "support": "R3_Pinned",
+      "subTrussBraced": true
+    },
+    {
+      "id": 17,
+      "label": "B17",
+      "chord": "BOT",
+      "station": 17,
+      "y_m": 48.625,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 18,
+      "label": "B18",
+      "chord": "BOT",
+      "station": 18,
+      "y_m": 51.25,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 19,
+      "label": "B19",
+      "chord": "BOT",
+      "station": 19,
+      "y_m": 53.875,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 20,
+      "label": "B20",
+      "chord": "BOT",
+      "station": 20,
+      "y_m": 56.5,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 21,
+      "label": "B21",
+      "chord": "BOT",
+      "station": 21,
+      "y_m": 59.125,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 22,
+      "label": "B22",
+      "chord": "BOT",
+      "station": 22,
+      "y_m": 61.75,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 23,
+      "label": "B23",
+      "chord": "BOT",
+      "station": 23,
+      "y_m": 64.375,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 24,
+      "label": "B24",
+      "chord": "BOT",
+      "station": 24,
+      "y_m": 67,
+      "z_m": 17,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 25,
+      "label": "T0",
+      "chord": "TOP",
+      "station": 0,
+      "y_m": 0,
+      "z_m": 19.5,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 26,
+      "label": "T1",
+      "chord": "TOP",
+      "station": 1,
+      "y_m": 3,
+      "z_m": 19.5978,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 27,
+      "label": "T2",
+      "chord": "TOP",
+      "station": 2,
+      "y_m": 6,
+      "z_m": 19.6957,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 28,
+      "label": "T3",
+      "chord": "TOP",
+      "station": 3,
+      "y_m": 9,
+      "z_m": 19.7935,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 29,
+      "label": "T4",
+      "chord": "TOP",
+      "station": 4,
+      "y_m": 12,
+      "z_m": 19.8913,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 30,
+      "label": "T5",
+      "chord": "TOP",
+      "station": 5,
+      "y_m": 15,
+      "z_m": 19.9891,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 31,
+      "label": "T6",
+      "chord": "TOP",
+      "station": 6,
+      "y_m": 18,
+      "z_m": 20.087,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 32,
+      "label": "T7",
+      "chord": "TOP",
+      "station": 7,
+      "y_m": 21,
+      "z_m": 20.1848,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 33,
+      "label": "T8",
+      "chord": "TOP",
+      "station": 8,
+      "y_m": 24,
+      "z_m": 20.2826,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 34,
+      "label": "T9",
+      "chord": "TOP",
+      "station": 9,
+      "y_m": 26.75,
+      "z_m": 20.3723,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 35,
+      "label": "T10",
+      "chord": "TOP",
+      "station": 10,
+      "y_m": 29.5,
+      "z_m": 20.462,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 36,
+      "label": "T11",
+      "chord": "TOP",
+      "station": 11,
+      "y_m": 32.25,
+      "z_m": 20.5516,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 37,
+      "label": "T12",
+      "chord": "TOP",
+      "station": 12,
+      "y_m": 35,
+      "z_m": 20.6413,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 38,
+      "label": "T13",
+      "chord": "TOP",
+      "station": 13,
+      "y_m": 37.75,
+      "z_m": 20.731,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 39,
+      "label": "T14",
+      "chord": "TOP",
+      "station": 14,
+      "y_m": 40.5,
+      "z_m": 20.8207,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 40,
+      "label": "T15",
+      "chord": "TOP",
+      "station": 15,
+      "y_m": 43.25,
+      "z_m": 20.9103,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 41,
+      "label": "T16",
+      "chord": "TOP",
+      "station": 16,
+      "y_m": 46,
+      "z_m": 21,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 42,
+      "label": "T17",
+      "chord": "TOP",
+      "station": 17,
+      "y_m": 48.625,
+      "z_m": 20.5625,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 43,
+      "label": "T18",
+      "chord": "TOP",
+      "station": 18,
+      "y_m": 51.25,
+      "z_m": 20.125,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 44,
+      "label": "T19",
+      "chord": "TOP",
+      "station": 19,
+      "y_m": 53.875,
+      "z_m": 19.6875,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 45,
+      "label": "T20",
+      "chord": "TOP",
+      "station": 20,
+      "y_m": 56.5,
+      "z_m": 19.25,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 46,
+      "label": "T21",
+      "chord": "TOP",
+      "station": 21,
+      "y_m": 59.125,
+      "z_m": 18.8125,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 47,
+      "label": "T22",
+      "chord": "TOP",
+      "station": 22,
+      "y_m": 61.75,
+      "z_m": 18.375,
+      "support": null,
+      "subTrussBraced": true
+    },
+    {
+      "id": 48,
+      "label": "T23",
+      "chord": "TOP",
+      "station": 23,
+      "y_m": 64.375,
+      "z_m": 17.9375,
+      "support": null,
+      "subTrussBraced": false
+    },
+    {
+      "id": 49,
+      "label": "T24",
+      "chord": "TOP",
+      "station": 24,
+      "y_m": 67,
+      "z_m": 17.5,
+      "support": null,
+      "subTrussBraced": true
+    }
+  ],
+  "baselineTopology": {
+    "totalNodes": 50,
+    "totalMembers": 97,
+    "chordsTop": 24,
+    "chordsBot": 24,
+    "verticals": 25,
+    "diagonals": 24,
+    "lockedVerticalStations": [
+      0,
+      8,
+      16,
+      24
+    ]
+  },
+  "handoffGate": {
+    "status": "APPROVED",
+    "verifiedBy": "Role 1 -> Role 2 Handoff",
+    "notes": "All 50 node coordinates (B0-B24, T0-T24), 67.00m span breakdown, 0.50m flip-up tip, and R1/R2 Roller + R3 Pinned supports verified against CAD centerline."
+  }
+}
